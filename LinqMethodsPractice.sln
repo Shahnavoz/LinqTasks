@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinqMethodsPractice", "LinqMethodsPractice\LinqMethodsPractice.csproj", "{BC6BE989-A1E7-441D-9C49-52CF9B845339}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinqClassTasks", "LinqClassTasks\LinqClassTasks.csproj", "{982E8365-8C8D-42BB-A9EE-C33F9F436328}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HomeTask28", "HomeTask28\HomeTask28.csproj", "{32241F71-F384-4449-971E-4D98FAF2A427}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BC6BE989-A1E7-441D-9C49-52CF9B845339}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC6BE989-A1E7-441D-9C49-52CF9B845339}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC6BE989-A1E7-441D-9C49-52CF9B845339}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC6BE989-A1E7-441D-9C49-52CF9B845339}.Release|Any CPU.Build.0 = Release|Any CPU
+		{982E8365-8C8D-42BB-A9EE-C33F9F436328}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{982E8365-8C8D-42BB-A9EE-C33F9F436328}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{982E8365-8C8D-42BB-A9EE-C33F9F436328}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{982E8365-8C8D-42BB-A9EE-C33F9F436328}.Release|Any CPU.Build.0 = Release|Any CPU
+		{32241F71-F384-4449-971E-4D98FAF2A427}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32241F71-F384-4449-971E-4D98FAF2A427}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32241F71-F384-4449-971E-4D98FAF2A427}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32241F71-F384-4449-971E-4D98FAF2A427}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
